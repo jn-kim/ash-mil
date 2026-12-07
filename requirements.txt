@@ -1,0 +1,16 @@
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.5.1+cu121
+torchvision==0.20.1+cu121
+transformers==5.2.0
+rad-dino==0.1.1
+huggingface_hub==1.4.1
+safetensors==0.7.0
+numpy==1.26.4
+Pillow==11.3.0
+scipy==1.15.3
+scikit-learn==1.7.2
+pycocotools==2.0.11
+tqdm==4.67.3
+cython==3.2.4
+packaging
+cxas @ git+https://github.com/ConstantinSeibold/ChestXRayAnatomySegmentation.git@3908955c4af7616bc3772d268f3f90e91e3194ac
